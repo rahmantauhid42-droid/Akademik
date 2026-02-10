@@ -105,18 +105,27 @@
                                             <th>Aksi</th>
                                         </tr>
                                     </thead>
+                                     <?php
+                                     include '../db.php';
+                                     $i = 1;
+                                     $data = mysqli_query($koneksi, "SELECT  * FROM siswa"); 
+                                     while($d = mysqli_fetch_array($data)){
+                                        ?>
                                     <tbody>
                                         <tr>
-                                            <td>1</td>
-                                            <td>Haekal</td>
-                                            <td>762734</td>
-                                            <td>haekal@gmail.com</td>
-                                            <td>pria</td>
+                                            <td><?php echo $i++ ?></td>
+                                            <td><?php echo $d['nama']; ?></td>
+                                            <td><?php echo $d['nisn']; ?></td>
+                                            <td><?php echo $d['gmail']; ?></td>
+                                            <td><?php echo $d['jk']; ?></td>
                                             <td>
                                                 <a href="#" class="btn btn-success btn-sm"><i class="fa fa-edit"></i></a>
                                                 <button class="btn btn-danger btn-sm"><i class="fa fa-trash"></i></button>
                                             </td>
                                         </tr>
+                                        <?php
+                                        }
+                                        ?>
                                     </tbody>
                                 </table>
                             </div>

@@ -200,9 +200,9 @@
                                             <td>0334343</td>
                                             <td>Bagas</td>
                                             <td>macho@gmail.com</td>
-                                            <td>lanang</td>
+                                            <td>pria</td>
                                             <td>
-                                                <a href="" class="btn btn-primary">edit</a>
+                                                <a href="halamaneditsiswa.php" class="btn btn-primary">edit</a>
                                                 <button class="btn btn-danger">hapus</button>
                                             </td>
                                         
